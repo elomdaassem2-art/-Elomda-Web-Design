@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080e1b">
+<meta name="description" content="Elomda Web Design - تصميم مواقع إلكترونية احترافية للمتاجر والشركات والمشروعات.">
+<title>Elomda Web Design | نصنع حضورك الرقمي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+ --bg:#080e1b;
+ --card:#111b2d;
+ --gold:#e8b85b;
+ --white:#f8fafc;
+ --muted:#a7b1c3;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:'Cairo',sans-serif;
+ background:var(--bg);
+ color:var(--white);
+ line-height:1.8;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,91%);margin:auto}
+header{
+ position:sticky;top:0;z-index:10;
+ background:rgba(8,14,27,.94);
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #ffffff12;
+}
+.nav{
+ min-height:75px;display:flex;align-items:center;
+ justify-content:space-between;gap:15px;
+}
+.logo{font-size:23px;font-weight:900;color:var(--gold)}
+.logo span{color:white}
+nav{display:flex;gap:22px;align-items:center}
+nav a{font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;
+ padding:12px 23px;border-radius:12px;
+ background:var(--gold);color:#17130a;
+ font-weight:800;border:0;cursor:pointer;
+ transition:.25s;
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn-outline{
+ background:transparent;border:1px solid var(--gold);
+ color:var(--gold);
+}
+.hero{
+ padding:100px 0 85px;
+ background:
+ radial-gradient(ellipse at 80% 10%,#b17c3022,transparent 40%),
+ radial-gradient(ellipse at 10% 90%,#2452a322,transparent 40%);
+}
+.hero-grid{
+ display:grid;grid-template-columns:1.2fr .8fr;
+ align-items:center;gap:45px;
+}
+.eyebrow{color:var(--gold);font-weight:800;font-size:14px}
+h1{font-size:clamp(35px,6vw,62px);line-height:1.35;margin:15px 0}
+h1 span{color:var(--gold)}
+.hero p{color:var(--muted);max-width:600px;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-box{
+ background:linear-gradient(145deg,#17243a,#0d1423);
+ border:1px solid #ffffff18;border-radius:25px;
+ padding:28px;box-shadow:0 25px 70px #0006;
+}
+.screen{
+ background:#080e1b;border:1px solid #ffffff20;
+ border-radius:15px;padding:16px;
+}
+.screen-top{display:flex;gap:6px;margin-bottom:17px}
+.dot{width:9px;height:9px;border-radius:50%;background:#e8b85b}
+.fake-line{height:10px;border-radius:10px;background:#26354b;margin:10px 0}
+.fake-banner{
+ height:125px;border-radius:12px;
+ background:linear-gradient(120deg,#b17c30,#263b61);
+ display:grid;place-items:center;font-size:28px;font-weight:900;
+ color:white;
+}
+.fake-products{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.fake-products div{height:65px;background:#17243a;border-radius:9px}
+section{padding:80px 0}
+.section-head{text-align:center;margin-bottom:40px}
+.section-head h2{font-size:32px}
+.section-head p{color:var(--muted);margin-top:8px}
+.gold{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+ background:var(--card);border:1px solid #ffffff12;
+ border-radius:19px;padding:25px;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:#e8b85b70}
+.icon{
+ width:48px;height:48px;display:grid;place-items:center;
+ background:#e8b85b19;border-radius:14px;
+ font-size:24px;margin-bottom:15px;
+}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+.project{
+ padding:0;overflow:hidden;
+}
+.project-art{
+ height:175px;display:grid;place-items:center;
+ font-size:35px;font-weight:900;
+}
+.project:nth-child(1) .project-art{background:linear-gradient(135deg,#533b2c,#d1a36a)}
+.project:nth-child(2) .project-art{background:linear-gradient(135deg,#3e204b,#d879a5)}
+.project:nth-child(3) .project-art{background:linear-gradient(135deg,#173b32,#82a77d)}
+.project-content{padding:20px}
+.tag{
+ display:inline-block;padding:4px 10px;
+ border-radius:20px;background:#e8b85b1b;
+ color:var(--gold);font-size:12px;margin-bottom:8px;
+}
+.project-content p{margin:8px 0 13px}
+.project-content a{color:var(--gold);font-size:14px;font-weight:700}
+.steps{counter-reset:step}
+.step{position:relative;padding-right:65px}
+.step:before{
+ counter-increment:step;content:counter(step);
+ position:absolute;right:0;top:0;
+ width:45px;height:45px;display:grid;place-items:center;
+ border-radius:13px;background:var(--gold);color:#17130a;font-weight:900;
+}
+.cta{
+ text-align:center;border-radius:25px;
+ padding:55px 25px;
+ background:linear-gradient(120deg,#17243a,#29344a);
+ border:1px solid #e8b85b40;
+}
+.cta p{color:var(--muted);margin:10px auto 25px}
+footer{
+ padding:30px 0;border-top:1px solid #ffffff12;
+ text-align:center;color:var(--muted);font-size:13px;
+}
+.whatsapp{
+ position:fixed;bottom:20px;left:20px;z-index:20;
+ background:#20c66b;color:white;border-radius:50px;
+ padding:12px 18px;font-weight:800;
+ box-shadow:0 8px 25px #0006;
+}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:26px}
+@media(max-width:760px){
+ .hero{padding:65px 0}
+ .hero-grid{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ nav{display:none;position:absolute;top:75px;right:0;left:0;
+ background:#101a2b;padding:20px;flex-direction:column}
+ nav.show{display:flex}
+ .menu-btn{display:block}
+ .nav .btn{display:none}
+ section{padding:60px 0}
+ .section-head h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="container nav">
+  <a href="#" class="logo">EL<span>OMDA</span>.</a>
+  <nav id="nav">
+   <a href="#home">الرئيسية</a>
+   <a href="#services">خدماتنا</a>
+   <a href="#work">أعمالنا</a>
+   <a href="#steps">طريقة العمل</a>
+   <a href="#contact">تواصل معنا</a>
+  </nav>
+  <a class="btn" href="#contact">اطلب موقعك</a>
+  <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('show')">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">ELomda Web Design</div>
+   <h1>مشروعك يستحق<br><span>حضورًا رقميًا أقوى</span></h1>
+   <p>نصمم مواقع إلكترونية عصرية تساعد نشاطك التجاري على عرض منتجاته وخدماته بشكل احترافي، وتسهّل وصول العملاء إليك.</p>
+   <div class="actions">
+    <a class="btn" href="#contact">ابدأ مشروعك الآن</a>
+    <a class="btn btn-outline" href="#work">شاهد نماذج أعمالنا</a>
+   </div>
+  </div>
+  <div class="hero-box">
+   <div class="screen">
+    <div class="screen-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    <div class="fake-banner">YOUR BRAND</div>
+    <div class="fake-line" style="width:65%"></div>
+    <div class="fake-line" style="width:90%"></div>
+    <div class="fake-products"><div></div><div></div><div></div></div>
+   </div>
+   <p style="text-align:center;margin-top:17px;color:var(--gold);font-weight:700">تصميم يناسب هوية مشروعك</p>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="section-head">
+   <h2>ماذا نقدم <span class="gold">لك؟</span></h2>
+   <p>حلول رقمية تناسب احتياجات نشاطك</p>
+  </div>
+  <div class="grid">
+   <div class="card"><div class="icon">🛍️</div><h3>المتاجر الإلكترونية</h3><p>اعرض منتجاتك وأسعارك وسهّل على عملائك إرسال طلباتهم.</p></div>
+   <div class="card"><div class="icon">🏢</div><h3>مواقع الشركات</h3><p>عرّف الناس بخدمات شركتك ومعلومات التواصل معها.</p></div>
+   <div class="card"><div class="icon">🍽️</div><h3>مواقع المطاعم</h3><p>اعرض المنيو والأصناف والأسعار بطريقة جذابة.</p></div>
+   <div class="card"><div class="icon">📱</div><h3>تصميم متوافق مع الهاتف</h3><p>تجربة استخدام مريحة على الموبايل والكمبيوتر.</p></div>
+   <div class="card"><div class="icon">📍</div><h3>معلومات نشاطك</h3><p>أضف العنوان ومواعيد العمل وطرق التواصل.</p></div>
+   <div class="card"><div class="icon">💬</div><h3>الطلب عبر واتساب</h3><p>اجعل التواصل وطلب المنتجات أسهل لعملائك.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="work" style="background:#0b1322">
+ <div class="container">
+  <div class="section-head">
+   <h2>نماذج من <span class="gold">أفكار التصميم</span></h2>
+   <p>نماذج تجريبية توضح أشكال المواقع التي يمكن تنفيذها</p>
+  </div>
+  <div class="grid">
+   <div class="card project">
+    <div class="project-art">FASHION</div>
+    <div class="project-content"><span class="tag">متجر ملابس</span><h3>متجر أزياء عصري</h3><p>عرض المنتجات والمقاسات والأسعار وطلبات واتساب.</p><a href="#contact">اطلب تصميمًا مشابهًا ←</a></div>
+   </div>
+   <div class="card project">
+    <div class="project-art">FLOWERS</div>
+    <div class="project-content"><span class="tag">محل ورد</span><h3>متجر ورد وهدايا</h3><p>عرض الباقات والصور والأسعار وتسهيل الطلب.</p><a href="#contact">اطلب تصميمًا مشابهًا ←</a></div>
+   </div>
+   <div class="card project">
+    <div class="project-art">RESTAURANT</div>
+    <div class="project-content"><span class="tag">مطعم وكافيه</span><h3>موقع مطعم احترافي</h3><p>منيو إلكتروني وأصناف ومعلومات التواصل.</p><a href="#contact">اطلب تصميمًا مشابهًا ←</a></div>
+   </div>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:20px">ملاحظة: هذه نماذج توضيحية وليست مواقع لعملاء حقيقيين.</p>
+ </div>
+</section>
+
+<section id="steps">
+ <div class="container">
+  <div class="section-head">
+   <h2>كيف نبدأ <span class="gold">معًا؟</span></h2>
+   <p>خطوات واضحة من الفكرة إلى إطلاق الموقع</p>
+  </div>
+  <div class="grid">
+   <div class="card step"><h3>نتعرف على نشاطك</h3><p>نعرف طبيعة مشروعك وما يحتاجه عملاؤك.</p></div>
+   <div class="card step"><h3>نحدد شكل الموقع</h3><p>نتفق على الصفحات والمميزات والتكلفة قبل التنفيذ.</p></div>
+   <div class="card step"><h3>ننفذ ونسلم</h3><p>نجهز الموقع ونراجع التفاصيل معك قبل الإطلاق.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="cta">
+   <div class="eyebrow">LET'S BUILD SOMETHING GREAT</div>
+   <h2>جاهز تطور مشروعك؟</h2>
+   <p>احكي لنا عن نشاطك، وخلينا نناقش الموقع المناسب ليك.</p>
+   <a class="btn" target="_blank" rel="noopener" href="https://wa.me/201042048828?text=السلام%20عليكم،%20حابب%20استفسر%20عن%20تصميم%20موقع%20إلكتروني">تواصل معنا عبر واتساب</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="logo">EL<span>OMDA</span> WEB DESIGN</div>
+  <p>نصنع حضورك الرقمي باحترافية.</p>
+  <p>© <span id="year"></span> Elomda Web Design - جميع الحقوق محفوظة</p>
+ </div>
+</footer>
+
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/201042048828?text=السلام%20عليكم،%20حابب%20استفسر%20عن%20تصميم%20موقع">
+واتساب ↗
+</a>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>{
+ a.addEventListener('click',()=>{
+  document.getElementById('nav').classList.remove('show');
+ });
+});
+</script>
+</body>
+</html>
